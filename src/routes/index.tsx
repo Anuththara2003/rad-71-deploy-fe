@@ -26,6 +26,7 @@ const RequireAuth = ({ children }: RequreAuthTypes) => {
   return <>{children}</>
 }
 
+console.log("Router loaded"+ RequireAuth)
 // home component eka portected kala
 
 export default function Router() {
